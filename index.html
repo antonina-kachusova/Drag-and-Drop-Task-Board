@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drag & Drop Task Board</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <main>
+    <h1>📋 My task board</h1>
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="A new task..." required />
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="row">
+      <div class="col-header start">Start</div>
+      <div class="col-header progress">Progress</div>
+      <div class="col-header done">Done</div>
+    </div>
+
+    <div class="row">
+      <div class="place" data-column="start"></div>
+      <div class="place" data-column="progress"></div>
+      <div class="place" data-column="done"></div>
+    </div>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
